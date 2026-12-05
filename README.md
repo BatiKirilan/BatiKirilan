@@ -1,7 +1,7 @@
 ### Hi, I'm Batıkan 👋
 
-Full-stack developer with 3 years of experience building web applications with
-**.NET, C#, React and SQL**.
+Software engineer with 3 years of experience on manufacturing systems: warehouse management,
+SAP / MES integrations and real-time data pipelines, mostly in C#, .NET, React and SQL Server.
 
 Outside work I'm into **football analytics**: I build side projects that turn
 public football data into models and interactive tools.
@@ -47,7 +47,7 @@ A tested Python toolkit built on public StatsBomb and Metrica data, covering exp
 
 #### 🧰 Tools
 
-**Day to day:** `C#` · `.NET` · `React` · `SQL`
+**Day to day:** `C#` · `.NET` · `React` · `SQL Server`
 
 **Data & analytics:** `Python` · `pandas` · `scikit-learn` · `NumPy` · `matplotlib` · `pytest`
 
