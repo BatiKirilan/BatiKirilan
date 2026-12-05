@@ -12,7 +12,7 @@ public football data into models and interactive tools.
 
 **[Does sacking the manager work?](https://github.com/BatiKirilan/hoca-etkisi)** · [interactive page](https://batikirilan.github.io/hoca-etkisi/) (EN/TR/IT)
 
-<a href="https://batikirilan.github.io/hoca-etkisi/"><img src="https://raw.githubusercontent.com/BatiKirilan/hoca-etkisi/main/reports/figures/event_study_control_super_lig.png" alt="Points per game around a manager change, sacked vs kept" width="560"></a>
+<a href="https://batikirilan.github.io/hoca-etkisi/"><img src="https://raw.githubusercontent.com/BatiKirilan/hoca-etkisi/main/reports/figures/event_study_control_super_lig_en.png" alt="Points per game around a manager change, sacked vs kept" width="560"></a>
 
 1,063 mid-season manager changes across the Süper Lig and Europe's top 6 leagues (2012–2026), compared with
 clubs in the same slump that kept their manager. The "new manager bounce" turns out to be mostly regression
